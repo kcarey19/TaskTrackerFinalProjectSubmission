@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TaskTracker</string>
+    <string name="add_task">Add task</string>
+    <string name="your_task_list">Your Task List</string>
+    <string name="title_activity_splash">SplashActivity</string>
+    <string name="title_activity_preferences">PreferencesActivity</string>
+    <string name="title_activity_help">HelpActivity</string>
+    <string name="title_activity_sub_goals">SubGoalsActivity</string>
+    <string name="title_activity_lists">ListsActivity</string>
+</resources>
